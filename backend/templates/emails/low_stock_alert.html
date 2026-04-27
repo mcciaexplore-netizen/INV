@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Low Stock Alert</title></head>
+<body style="font-family: 'IBM Plex Sans', Arial, sans-serif; background: #F5F2ED; padding: 32px;">
+  <div style="max-width: 560px; margin: 0 auto; background: #FEFCF9; border: 1px solid #DDD8CF; border-radius: 8px; padding: 32px;">
+    <h2 style="color: #B53A2A; margin-top: 0;">⚠ Low Stock Alert</h2>
+    <p style="color: #1C1A17;">The following item has fallen below its reorder level:</p>
+    <table style="width: 100%; border-collapse: collapse; margin: 16px 0;">
+      <tr style="border-bottom: 1px solid #DDD8CF;">
+        <td style="padding: 8px 0; color: #7A7269;">Item</td>
+        <td style="padding: 8px 0; font-weight: 600; color: #1C1A17;">{{ item_name }}</td>
+      </tr>
+      <tr style="border-bottom: 1px solid #DDD8CF;">
+        <td style="padding: 8px 0; color: #7A7269;">Current Stock</td>
+        <td style="padding: 8px 0; color: #B53A2A; font-weight: 600;">{{ current_balance }} {{ unit }}</td>
+      </tr>
+      <tr>
+        <td style="padding: 8px 0; color: #7A7269;">Reorder Level</td>
+        <td style="padding: 8px 0; color: #1C1A17;">{{ reorder_level }} {{ unit }}</td>
+      </tr>
+    </table>
+    <p style="color: #7A7269; font-size: 14px; margin-bottom: 0;">Log in to your inventory dashboard to take action.</p>
+  </div>
+</body>
+</html>

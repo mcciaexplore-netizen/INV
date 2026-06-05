@@ -11,6 +11,11 @@
 
 ---
 
+
+### Admin login credentials
+Email: owner@example.com
+Password: admin123
+
 ### 1.1 User Profiles
 
 | Field | User A — Admin/Owner | User B — Supervisor (Edge Case) | User C — Staff (Edge Case) |

@@ -1,6 +1,6 @@
 import axios from 'axios'
 import { useEffect } from 'react'
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
+import { BrowserRouter, Navigate, Outlet, Route, Routes } from 'react-router-dom'
 
 // Layouts
 import OwnerLayout from './components/layouts/OwnerLayout'
@@ -222,4 +222,3 @@ function RootRedirect() {
   if (user.role === 'staff') return <Navigate to="/stock/in" replace />
   return <Navigate to="/requisitions/mine" replace />
 }
-

@@ -29,7 +29,10 @@ apiClient.interceptors.response.use(
   async (error) => {
     const originalRequest = error.config
 
-    if (error.response?.status === 401 && !originalRequest._retry) {
+    // Skip refresh-retry for the login endpoint — a 401 there means wrong credentials,
+    // not an expired token, so we let it propagate to the caller's catch block.
+    const url = originalRequest.url || ''
+    if (error.response?.status === 401 && !originalRequest._retry && !url.endsWith('/auth/login/')) {
       if (isRefreshing) {
         return new Promise((resolve) => {
           refreshSubscribers.push((token) => {

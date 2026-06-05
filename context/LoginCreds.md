@@ -2,14 +2,14 @@ Email: owner@example.com
 Password: admin123
 
 # Django_backend
-cd e:/MCCIA/inv/backend
+cd backend
 python -m venv venv  #to create venv
 .\venv\Scripts\Activate.ps1 #to start venv
 python manage.py runserver
 
 
 # Celery worker 
-cd e:/MCCIA/inv/backend
+cd backend
 .\venv\Scripts\Activate.ps1
 celery -A config worker -l info
 
